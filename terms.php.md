@@ -1,5 +1,5 @@
 ## 📜 Propósito
-`terminos.php` es la página dedicada a mostrar los **Términos y Condiciones de uso** del sitio web. Su función principal es informar al usuario sobre las normas, responsabilidades y condiciones legales que rigen el uso de la plataforma.
+`terms.php` es la página dedicada a mostrar los **Términos y Condiciones de uso** del sitio web. Su función principal es informar al usuario sobre las normas, responsabilidades y condiciones legales que rigen el uso de la plataforma.
 
 ## ⚙️ Funcionalidades clave
 - **Texto legal**: Explica los derechos y obligaciones del usuario y del propietario del sitio.
