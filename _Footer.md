@@ -1,7 +1,7 @@
 ---
 
 ## 📚 Más información
-- [Inicio](https://github.com/Ballwictb/Finanzapp/wiki/Bienvenidos-a-FinanzApp)
+- [Inicio](https://github.com/Ballwictb/Finanzapp/wiki/Home)
 - [Licencia](https://github.com/Ballwictb/Finanzapp/wiki/License)
 
 ---
