@@ -18,7 +18,7 @@ Al igual que en otras páginas, `contact.php` incluye `header.php`, `footer.php`
 
 * `header.php`: Contiene la navegación principal.
 * `footer.php`: Incluye información de copyright y enlaces a otras páginas como `cookies.php` y `terminos.php`.
-* `header_mobile.php`: Se muestra en dispositivos móviles, sustituyendo al header estándar de escritorio.
+* `mobileMenu.php`: Se muestra en dispositivos móviles, sustituyendo al header estándar de escritorio.
 
 ## 🧩 Archivos relacionados
 * `initEmail.js`: Inicializa el servicio de EmailJS usando una clave de servicio y configura la API de envío de correos.
