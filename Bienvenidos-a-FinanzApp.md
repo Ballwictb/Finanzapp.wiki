@@ -1,4 +1,4 @@
-# 🏠 Bienvenido a **FinanzApp**
+# 🏠 Bienvenidos a **FinanzApp**
 
 La aplicación que te ayudará a gestionar tus finanzas personales de manera sencilla y eficiente.
 
